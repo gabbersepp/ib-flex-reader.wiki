@@ -1,5 +1,3 @@
-# Activity Flex Query Details
-
 ### Format
 Use always XML. CSV is not supported!
 
