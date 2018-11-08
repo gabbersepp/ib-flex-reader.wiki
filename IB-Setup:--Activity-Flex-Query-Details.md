@@ -12,3 +12,5 @@ Use "Default" as I do not know what the other option means ;-)
 
 ### Display Account Alias in Place of Account ID?
 -> No
+
+[[images/ibflex_2.JPG|alt=config]]
